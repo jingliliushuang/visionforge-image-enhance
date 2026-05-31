@@ -1,0 +1,20 @@
+[
+  {
+    "id": "14cb323049684805823a5fee25662f00",
+    "filename": "OIP-C (1).webp",
+    "status": "done",
+    "original_url": "http://localhost:8000/storage/uploads/14cb323049684805823a5fee25662f00.webp",
+    "result_url": "http://localhost:8000/storage/results/14cb323049684805823a5fee25662f00_enhanced.png",
+    "algorithm": "opencv-denoise-clahe-unsharp-v1",
+    "created_at": "2026-05-31T06:57:10.069714+00:00"
+  },
+  {
+    "id": "d7bd32783cad49d3a3fa5351841e0736",
+    "filename": "qxxdg.jpg",
+    "status": "done",
+    "original_url": "http://localhost:8000/storage/uploads/d7bd32783cad49d3a3fa5351841e0736.jpg",
+    "result_url": "http://localhost:8000/storage/results/d7bd32783cad49d3a3fa5351841e0736_enhanced.png",
+    "algorithm": "opencv-denoise-clahe-unsharp-v1",
+    "created_at": "2026-05-31T06:51:03.401100+00:00"
+  }
+]
